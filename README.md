@@ -4,12 +4,6 @@
   <img src='./public/typograph-og.jpg' alt='Typography' width='600'/>
 </p>
 
-<h6 align='center'>
-<a href="https://astro-theme-typography.vercel.app/">Live Demo</a>
-</h6>
-<h5 align='center'>
-<b>This work is rewrite from <a href="https://github.com/sumimakito/hexo-theme-typography">hexo-theme-Typography</a></b>
-</h5>
 <p align='center'>
 <b>English</b> | <a href="./README.zh-CN.md">简体中文</a>
 </p>
@@ -17,7 +11,7 @@
 ## Features
 
 - Build with **Astro**, **TypeScript** and **UnoCSS**
-- **Fast**. 100% [Pagespeed Score](https://pagespeed.web.dev/analysis/https-astro-theme-typography-vercel-app/j34nq9tx0s?form_factor=desktop).
+- **Fast**.
 - **Typography** Derived from prevalent Chinese typographic norms and aims to provide an enhanced reading experience for website visitors.
 - **Responsive**. Responsive and works well on all screen sizes.
 - **Accessible**. A well thought out semantic and accessible content.
@@ -27,30 +21,7 @@
 - Support Disqus, Giscus, Twikoo as comment service.
 - Dark mode support.
 
-## Demo
-
-> Submit a PR to add your blog Demo.
-
-- [Live Demo](https://astro-theme-typography.vercel.app/)
-- [My Blog](https://blog.moeyua.com/)
-- [Julyfun's Blog (how to fully build this blog using `bun` in minutes)](https://julyfun.fun/posts/%E5%85%89%E9%80%9F%E6%90%AD%E5%BB%BA%E8%BF%99%E6%A0%B7%E4%B8%80%E4%B8%AA%E5%8D%9A%E5%AE%A2/)
-- [Jinx's Blog](https://blog.mytest.cc/)
-- [Unconventional Reading Notes](https://books.beyondxin.top/)
-
-## Getting Started
-
-Typography is a minimal, responsive and SEO-friendly Astro blog theme. This guide will help you get started with a new project.
-
-### Quick Start
-
-You can fork the repository to your account by clicking the Fork button in the upper right corner, click the button below, select the repository you just forked, click the Import button, and you will be taken to the project configuration page.
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new)
-[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start)
-
-Or you can refer to the [Astro](https://docs.astro.build/guides/deploy/) documentation to deploy to your favorite platform.
-
-### Add post
+## Add post
 
 You can add content by creating a new markdown file in `src/content/posts`. The file need metadata in the frontmatter, like this:
 
@@ -70,10 +41,6 @@ Or, you can use the following command in your terminal to create a new post:
 pnpm theme:create
 ```
 
-## Updating the theme
-
-You can simply [`Sync Fork`](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork) on your own forked project (do not click Discard Changes, otherwise you will lose your own changes).
-
 ## Customization
 
 Typography is highly customizable. The default configuration file is [src/.config/default.ts](src/.config/default.ts), you can override the default configuration in [src/.config/user.ts](src/.config/user.ts) as needed.
@@ -86,7 +53,7 @@ Typography has built-in support for adding links to your social media accounts t
 socials: [
   {
     name: 'github',
-    href: 'https://github.com/moeyua/astro-theme-typography'
+    href: 'https://github.com/tsglz/astro-theme-typography'
   }
 ]
 ```
@@ -161,7 +128,7 @@ comments: {
 
 Based on the [Giscus web component](https://github.com/giscus/giscus-component?tab=readme-ov-file#using-the-web-component) implementation.
 
-The prop names are the same as the data- attributes shown on the [giscus website](<(https://giscus.app/)>), but written in camelCase with the data- prefix and dashes removed.
+The prop names are the same as the data- attributes shown on the [giscus website](https://giscus.app/), but written in camelCase with the data- prefix and dashes removed.
 
 You can enable Giscus by adding the following configuration to the config file:
 
@@ -169,10 +136,10 @@ You can enable Giscus by adding the following configuration to the config file:
 {
   comments: {
     giscus: {
-      repo: 'moeyua/astro-theme-typography'
-      repoId: 'R_kgDOKy9HOQ'
+      repo: 'owner/repo'
+      repoId: 'your-repo-id'
       category: 'General'
-      categoryId: 'DIC_kwDOKy9HOc4CegmW'
+      categoryId: 'your-category-id'
       mapping: 'title'
       strict: '0'
       reactionsEnabled: '1'
@@ -199,14 +166,3 @@ You can enable Twikoo by adding the following configuration to the config file:
   }
 }
 ```
-
-## Pagespeed Score
-
-[![Pagespeed Score](https://github.com/moeyua/astro-theme-typography/assets/45156493/2272f576-d6ff-49ef-a294-5c2acf365907)](https://pagespeed.web.dev/analysis/https-astro-theme-typography-vercel-app/j34nq9tx0s?form_factor=desktop)
-
-## TODO
-
-- [ ] WebSub
-- [x] comment
-- [ ] search
-- [ ] analytics
