@@ -1,7 +1,7 @@
 ---
-title: VirusTotal-yara 规则学习（一）
+title: VirusTotal-yara 规则学习
 pubDate: 2025-12-18
-categories: ['Yara']
+categories: ['样本分析']
 description: 'VirusTotal支持两种yara规则使用方式：上传到Livehunt匹配未来样本，或用Retrohunt对历史样本批量匹配。yara规则由字符串定义和条件组成，字符串类型包括十六进制、文本和正则表达式，各有多种修饰符增强匹配能力。实际应用中需平衡严格性与准确性，避免误报漏报，且规则需持续更新以应对攻防对抗。'
 slug:
 ---
@@ -301,7 +301,7 @@ rule test_match
 }
 ```
 
-这段规则匹配了三部分内容，首先是 $a 检测常见的注册表持久化路径；然后通过 $b 检测 PE 文件头 MZ；最后通过 $rwx 十六进制匹配典型的 mov rax, ...; mov r8, ...; call [func] 形式，尝试匹配 RWX 分配。
+这段规则匹配了三部分内容，首先是 \$a 检测常见的注册表持久化路径；然后通过 \$b 检测 PE 文件头 MZ；最后通过 \$rwx 十六进制匹配典型的 mov rax, ...; mov r8, ...; call [func] 形式，尝试匹配 RWX 分配。
 
 这段规则需要三点均满足才匹配（PE 恶意样本 + 持久化 + RWX），限制较为严格，容易产生误报和漏报：
 

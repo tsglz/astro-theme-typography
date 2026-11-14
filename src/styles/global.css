@@ -1,8 +1,12 @@
 :root {
   --color-primary: theme('colors.primary');
   --color-background: theme('colors.background');
-  --color-shadow: theme('fontFamily.ui');
-  --font-ui: theme('colors.shadow');
+  --color-shadow: theme('colors.shadow');
+  --font-ui: theme('fontFamily.ui');
+}
+
+html.dark {
+  --color-shadow: #FFFFFF0A;
 }
 
 html {

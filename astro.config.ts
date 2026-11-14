@@ -1,3 +1,4 @@
+import fs from 'node:fs'
 import mdx from '@astrojs/mdx'
 import sitemap from '@astrojs/sitemap'
 import swup from '@swup/astro'
@@ -9,6 +10,10 @@ import remarkMath from 'remark-math'
 import UnoCSS from 'unocss/astro'
 import devtoolsJson from 'vite-plugin-devtools-json'
 import { themeConfig } from './src/.config'
+import { remarkCjkQuotes } from './src/plugins/remark-cjk-quotes'
+
+// TextMate grammar from infosec-intern/vscode-yara (MIT). See src/shiki/yara.LICENSE.
+const yaraGrammar = JSON.parse(fs.readFileSync(new URL('./src/shiki/yara.tmLanguage.json', import.meta.url), 'utf8'))
 
 // https://astro.build/config
 export default defineConfig({
@@ -24,6 +29,7 @@ export default defineConfig({
   },
   markdown: {
     remarkPlugins: [
+      remarkCjkQuotes,
       remarkMath,
     ],
     rehypePlugins: [
@@ -33,6 +39,13 @@ export default defineConfig({
     shikiConfig: {
       theme: 'dracula',
       wrap: true,
+      langs: [
+        {
+          ...yaraGrammar,
+          id: 'yara',
+          aliases: ['yar'],
+        },
+      ],
     },
   },
   integrations: [
