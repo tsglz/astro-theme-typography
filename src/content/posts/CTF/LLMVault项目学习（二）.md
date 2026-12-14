@@ -1,7 +1,7 @@
 ---
 title: LLMVault 项目学习（二）
 pubDate: 2026-7-31
-categories: ['LLM_hacker']
+categories: ['CTF']
 description: '包含了错误的输出处理、过度代理、系统漏洞泄露 3 个场景'
 slug:
 ---

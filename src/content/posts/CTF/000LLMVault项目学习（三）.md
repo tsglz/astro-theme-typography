@@ -1,7 +1,7 @@
 ---
 title: LLMVault 项目学习（三）
 pubDate: 2026-10-19
-categories: ['LLM_hacker']
+categories: ['CTF']
 description: '包含了 RAG 检索层缺失 ACL 过滤导致的越权泄漏、谄媚性过度依赖、 3 个场景'
 slug:
 draft: true

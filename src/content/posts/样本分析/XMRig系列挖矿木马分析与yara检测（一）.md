@@ -1,7 +1,7 @@
 ---
 title: XMRig系列挖矿木马分析与yara检测（一）
 pubDate: 2026-1-26
-categories: ['样本分析','Yara']
+categories: ['样本分析']
 description: 'XMRig是专为门罗币设计的高性能CPU挖矿软件，可高效利用资源，优化容器环境使用，支持参数调整。本文将从开源代码和样本库分析XMRig系列挖矿木马，找出通用检测规则。首个样本xmrig.exe实为启动器而非矿工程序，它构造命令行参数，包含关键IOC"xmrigMiner.exe"和后台运行参数"- -daemonized"。作者已编写简单匹配规则检测此类投递型Miner Wrapper。'
 slug:
 ---
